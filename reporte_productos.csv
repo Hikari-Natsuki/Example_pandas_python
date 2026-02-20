@@ -1,0 +1,6 @@
+﻿id,nombre,descripcion,codigo,precio,stock
+1,PlayStation 5 Slim,"Consola de videjuegos, 1TB de almacenamiento, 16GB de RAM DDR5",1542697,2900000,50
+2,PlayStation 5 Pro,"Consola de videjuegos versión PRO, 2TB de almacenamiento, 20GB de RAM DDR5",53598051,4500000,50
+3,"Computador Asus Ryzen 7 7900, 2TB de almacenamiento, 20GB de RAM DDR5, RX 6700x",Videojuego de la marca Rockstar para PS4 y PS5,78539809,5000000,0
+5,Computador Asus,"Computador Asus Ryzen 7 7900, 2TB de almacenamiento, 20GB de RAM DDR5, RX 6700x",35611318,5000000,10
+7,Computador Ryzen,"Computador Ryzen 9 7900, 2TB de almacenamiento, 32GB de RAM DDR5, RX6700x",61385785,4500000,10
